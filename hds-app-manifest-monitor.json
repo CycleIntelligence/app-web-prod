@@ -1,0 +1,21 @@
+{
+  "format": "hds-app-manifest",
+  "formatVersion": 1,
+  "appCode": "cycle-intelligence-monitor",
+  "name": {
+    "en": "Cycle Intelligence Monitor",
+    "fr": "Cycle Intelligence Monitor",
+    "es": "Cycle Intelligence Monitor",
+    "it": "Cycle Intelligence Monitor"
+  },
+  "description": {
+    "en": "For practitioners: follow the cycle charts your patients share with you, read-only.",
+    "fr": "Pour les praticien·nes : suivez, en lecture seule, les tableaux de cycle que vos patientes partagent avec vous.",
+    "es": "Para profesionales: sigue, solo en lectura, los registros de ciclo que tus pacientes comparten contigo.",
+    "it": "Per i professionisti: segui, in sola lettura, i grafici del ciclo che le tue pazienti condividono con te."
+  },
+  "icon": "https://cycleintelligence.github.io/app-web-prod/hds-icon-256.png",
+  "open": {
+    "web": "https://cycleintelligence.github.io/app-web-prod/monitor/"
+  }
+}

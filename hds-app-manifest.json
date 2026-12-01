@@ -1,0 +1,21 @@
+{
+  "format": "hds-app-manifest",
+  "formatVersion": 1,
+  "appCode": "cycle-intelligence",
+  "name": {
+    "en": "Cycle Intelligence",
+    "fr": "Cycle Intelligence",
+    "es": "Cycle Intelligence",
+    "it": "Cycle Intelligence"
+  },
+  "description": {
+    "en": "Chart your cycle with a fertility awareness method and share it with your practitioner.",
+    "fr": "Tenez le tableau de votre cycle selon une méthode naturelle et partagez-le avec votre praticien·ne.",
+    "es": "Registra tu ciclo con un método de conocimiento de la fertilidad y compártelo con tu profesional.",
+    "it": "Registra il tuo ciclo con un metodo naturale e condividilo con il tuo professionista."
+  },
+  "icon": "https://cycleintelligence.github.io/app-web-prod/hds-icon-256.png",
+  "open": {
+    "web": "https://cycleintelligence.github.io/app-web-prod/app/"
+  }
+}

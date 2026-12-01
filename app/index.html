@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Cycle Intelligence</title>
+  <meta name="application-name" content="Cycle Intelligence">
+  <meta name="description" content="NFP/FAM fertility awareness for couples, women and clinicians.">
+  <!-- Colour of the browser or phone bar: the page background. Set again at start-up for the palette and the theme (src/services/theme.ts). -->
+  <meta name="theme-color" content="#F4F2EC">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <!-- Opened from the home screen of an iPhone: the clock and battery stay readable on a light page. -->
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Cycle Intel">
+  <!-- Icons and install manifest of the default palette; start-up swaps them when the person chose the other one. -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/app-web-prod/app/icons/classic-180.png">
+  <link rel="icon" type="image/svg+xml" href="/app-web-prod/app/icons/classic.svg">
+  <link rel="manifest" href="/app-web-prod/app/manifest-classic.webmanifest">
+  <script>
+    // Before the first paint: the theme and the palette the person chose, so the app
+    // never opens on the wrong colours. Same rules as src/services/theme.ts, which
+    // takes over once the app has loaded.
+    (function () {
+      var one = function (value, allowed) { return allowed.indexOf(value) >= 0 ? value : null; };
+      var stored = function (key) { try { return localStorage.getItem(key); } catch (e) { return null; } };
+      var query = new URLSearchParams(location.search);
+      var theme = one(query.get('theme'), ['light', 'dark']) || one(stored('ci-app:theme'), ['light', 'dark']);
+      if (!theme) theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      var palette = one(query.get('palette'), ['bloom', 'classic']) || one(stored('ci-app:palette'), ['bloom', 'classic']) || 'classic';
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.dataset.palette = palette;
+    })();
+  </script>
+  <!-- The colour the app opens on, until its stylesheet and its opening screen arrive: the hero colour
+       (--hero-from) of each palette and theme. A test keeps these four values equal to the stylesheets. -->
+  <style>
+    html { background: #DDE8FF; }
+    html[data-theme='dark'] { background: #2B3C8F; }
+    html[data-palette='classic'] { background: #085041; }
+    html[data-palette='classic'][data-theme='dark'] { background: #0A4A3C; }
+  </style>
+  <script type="module" crossorigin src="/app-web-prod/app/assets/index-DS-j3FrX.js"></script>
+  <link rel="modulepreload" crossorigin href="/app-web-prod/app/assets/rolldown-runtime-COnpUsM8.js">
+  <link rel="modulepreload" crossorigin href="/app-web-prod/app/assets/react-DDWC9v9U.js">
+  <link rel="modulepreload" crossorigin href="/app-web-prod/app/assets/hds-lib-C2YdvSnq.js">
+  <link rel="stylesheet" crossorigin href="/app-web-prod/app/assets/index-d3nvzKri.css">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>

@@ -1,0 +1,192 @@
+{
+  "$schema": "https://healthdatasafe.github.io/hds-lib-js/schemas/appTemplate.json",
+  "format": "hds-dataset-template",
+  "formatVersion": 1,
+  "id": "cycle-intelligence",
+  "version": "1.2.0",
+  "publishedAt": "2026-12-01",
+  "app": {
+    "id": "cycle-intelligence",
+    "name": {
+      "en": "Cycle Intelligence"
+    },
+    "publisher": "Dr. Thomas Bouchard",
+    "url": "https://cycleintelligence.github.io/app-web-prod/app/",
+    "contact": "https://github.com/healthdatasafe/tbouchard-cycle-intelligence/issues",
+    "appVersion": "0.24.0"
+  },
+  "dataModel": {
+    "publicationDate": "2026-10-02T12:04:31.337Z"
+  },
+  "title": {
+    "en": "Cycle Intelligence — NFP/FAM chart",
+    "fr": "Cycle Intelligence — graphique PFN"
+  },
+  "description": {
+    "en": "Daily fertility-awareness log: bleeding, cervical fluid, LH/E3G/PdG/FSH, BBT, intercourse, symptoms — plus the data connected Mira and Tempdrop devices add."
+  },
+  "consent": {
+    "en": "I share my Cycle Intelligence chart (read-only) with my practitioner. I can revoke at any time from my HDS account."
+  },
+  "chat": true,
+  "sections": [
+    {
+      "key": "cycle-recurring",
+      "type": "recurring",
+      "name": {
+        "en": "Cycle landmarks"
+      },
+      "itemKeys": [
+        "fertility-cycles-start",
+        "fertility-cycles-peak-day",
+        "fertility-cycles-period-end",
+        "fertility-cycles-ovulation",
+        "fertility-cycles-fertile-window"
+      ],
+      "itemCustomizations": {
+        "fertility-cycles-start": {
+          "required": true,
+          "reminder": {
+            "expectedInterval": {
+              "min": "P21D",
+              "max": "P35D"
+            },
+            "importance": "must"
+          }
+        }
+      }
+    },
+    {
+      "key": "daily-recurring",
+      "type": "recurring",
+      "name": {
+        "en": "Daily observations"
+      },
+      "itemKeys": [
+        "body-vulva-bleeding",
+        "body-vulva-bleeding-browndark",
+        "body-vulva-bleeding-clots",
+        "body-vulva-bleeding-miscarriage",
+        "body-vulva-bleeding-postpartum",
+        "body-vulva-mucus-inspect",
+        "body-vulva-cervix-position",
+        "body-temperature-basal",
+        "body-urine-hormones-lh",
+        "body-urine-hormones-e3g",
+        "body-urine-hormones-pdg",
+        "body-urine-hormones-fsh",
+        "body-urine-hormones-hcg",
+        "fertility-test-opk",
+        "fertility-test-pregnancy",
+        "fertility-sexual-activity",
+        "fertility-ttc-tta"
+      ],
+      "itemCustomizations": {
+        "body-temperature-basal": {
+          "required": true,
+          "repeatable": "P1D"
+        },
+        "body-vulva-mucus-inspect": {
+          "repeatable": "P1D"
+        }
+      }
+    },
+    {
+      "key": "symptoms-recurring",
+      "type": "recurring",
+      "name": {
+        "en": "Symptoms & wellbeing"
+      },
+      "itemKeys": [
+        "symptom-gastrointestinal-cramps-severity",
+        "symptom-gastrointestinal-bloating-severity",
+        "symptom-gastrointestinal-nausea-severity",
+        "symptom-gastrointestinal-constipation-severity",
+        "symptom-gastrointestinal-diarrhea-severity",
+        "symptom-gastrointestinal-gas-severity",
+        "symptom-gastrointestinal-cravings-severity",
+        "symptom-pain-headache-severity",
+        "symptom-pain-migraine-severity",
+        "symptom-pain-sore-breasts-severity",
+        "symptom-pain-backache-severity",
+        "symptom-general-fatigue-severity",
+        "symptom-sleep-insomnia-severity",
+        "symptom-neurological-dizziness-severity",
+        "symptom-metabolic-water-retention-severity",
+        "symptom-dermatological-hair-growth-severity",
+        "symptom-dermatological-hair-loss-severity",
+        "body-skin-acne",
+        "body-skin-dry",
+        "body-skin-oily",
+        "body-skin-glowing",
+        "wellbeing-mood",
+        "wellbeing-sex-drive",
+        "wellbeing-mental-distress-anxiety",
+        "wellbeing-mental-distress-stress"
+      ]
+    },
+    {
+      "key": "lifestyle-recurring",
+      "type": "recurring",
+      "name": {
+        "en": "Lifestyle & other"
+      },
+      "itemKeys": [
+        "body-weight",
+        "medication-intake-basic",
+        "nutrition-appetite",
+        "activity-cycling-intensity",
+        "activity-hiit-intensity",
+        "activity-hiking-intensity",
+        "activity-jogging-intensity",
+        "activity-pilates-intensity",
+        "activity-stretching-intensity",
+        "activity-swimming-intensity",
+        "activity-weights-intensity",
+        "activity-yoga-intensity"
+      ]
+    }
+  ],
+  "existingStreamRefs": [
+    {
+      "streamId": "fertility-ci-custom-notes",
+      "permissions": [
+        "read"
+      ],
+      "purpose": "app-private",
+      "label": {
+        "en": "Daily notes (Cycle Intelligence)"
+      }
+    },
+    {
+      "streamId": "fertility-ci-custom-peak-source",
+      "permissions": [
+        "read"
+      ],
+      "purpose": "app-private",
+      "label": {
+        "en": "Peak confirmation source"
+      }
+    },
+    {
+      "streamId": "fertility-ci-custom-intercourse-no",
+      "permissions": [
+        "read"
+      ],
+      "purpose": "app-private",
+      "label": {
+        "en": "Explicit 'no intercourse'"
+      }
+    },
+    {
+      "streamId": "fertility-ci-custom-not-cycle-start",
+      "permissions": [
+        "read"
+      ],
+      "purpose": "app-private",
+      "label": {
+        "en": "Not a period start (dismissed inferred cycle start)"
+      }
+    }
+  ]
+}
