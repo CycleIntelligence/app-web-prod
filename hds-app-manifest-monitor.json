@@ -14,8 +14,8 @@
     "es": "Para profesionales: sigue, solo en lectura, los registros de ciclo que tus pacientes comparten contigo.",
     "it": "Per i professionisti: segui, in sola lettura, i grafici del ciclo che le tue pazienti condividono con te."
   },
-  "icon": "https://cycleintelligence.github.io/app-web-prod/hds-icon-256.png",
+  "icon": "https://app.cycleintelligence.com/hds-icon-256.png",
   "open": {
-    "web": "https://cycleintelligence.github.io/app-web-prod/monitor/"
+    "web": "https://app.cycleintelligence.com/monitor/"
   }
 }

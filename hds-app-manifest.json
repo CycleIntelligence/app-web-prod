@@ -14,8 +14,8 @@
     "es": "Registra tu ciclo con un método de conocimiento de la fertilidad y compártelo con tu profesional.",
     "it": "Registra il tuo ciclo con un metodo naturale e condividilo con il tuo professionista."
   },
-  "icon": "https://cycleintelligence.github.io/app-web-prod/hds-icon-256.png",
+  "icon": "https://app.cycleintelligence.com/hds-icon-256.png",
   "open": {
-    "web": "https://cycleintelligence.github.io/app-web-prod/app/"
+    "web": "https://app.cycleintelligence.com/app/"
   }
 }

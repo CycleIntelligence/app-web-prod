@@ -3,15 +3,15 @@
   "format": "hds-dataset-template",
   "formatVersion": 1,
   "id": "cycle-intelligence",
-  "version": "1.2.0",
-  "publishedAt": "2026-12-01",
+  "version": "1.2.1",
+  "publishedAt": "2026-12-07",
   "app": {
     "id": "cycle-intelligence",
     "name": {
       "en": "Cycle Intelligence"
     },
     "publisher": "Dr. Thomas Bouchard",
-    "url": "https://cycleintelligence.github.io/app-web-prod/app/",
+    "url": "https://app.cycleintelligence.com/app/",
     "contact": "https://github.com/healthdatasafe/tbouchard-cycle-intelligence/issues",
     "appVersion": "0.24.0"
   },
